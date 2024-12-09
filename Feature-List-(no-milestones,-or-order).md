@@ -1,0 +1,14 @@
+- css waving
+- font family
+- text selection
+- selector input
+- keyboard shortcuts
+- wave mouse movement
+- wave wasd movement
+- wave image recognition
+- easter eggs   
+- state machine log view stability
+- graphql integration
+- settings saveable
+- settings sync
+- backend delivered defaults 
