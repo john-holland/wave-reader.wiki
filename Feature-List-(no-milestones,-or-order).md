@@ -1,4 +1,4 @@
-- css waving
+- css 3d waving
 - font family
 - text selection
 - selector input
