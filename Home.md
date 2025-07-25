@@ -3,9 +3,9 @@ Welcome to the wave-reader wiki & specification!
 
 ## Introduction
 
-           1.1 Purpose
+1.1 Purpose
 
-           - A reading extension to help browser users conquer reading, attention, and tracking issues.
+           A reading extension to help browser users conquer reading, attention, and tracking issues.
 
            1.2 Intended Audience
 
