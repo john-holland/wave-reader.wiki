@@ -1,4 +1,5 @@
-# Welcome to the wave-reader wiki & specification!
+# 
+Welcome to the wave-reader wiki & specification!
 
 ## Introduction
 
@@ -42,9 +43,13 @@
 
 ## Overall Description
 
-2.1 User Needs
+       2.1 User Needs
+
+              Users need the ability to smoothly and subletly manipulate the screen in 3D to help them track and focus on text. Additionally, they need to quickly toggle this effect for usefulness. Those with ADD and dyslexia can experience fugue states more easily, and in addition to toggling the wave, need some sort of audio feedback to help them stay on track. The audio feedback should adjust scores and melody to help effect perception of time. 
 
 2.2 Assumptions and Dependencies
+
+              Eyes track semi automatically with the wave, like you're holding a book or phone. Music with complicated rhythm and harmonies can help slow perception of time, and help users stay on track with complicated tasks, whereas music with simple repitition can smooth perception of time, and help users get passed meanial tasks by inducing a fugue state.
 
 ## System Features and Requirements
 
