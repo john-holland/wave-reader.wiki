@@ -1,0 +1,1 @@
+Thank you for reading the wave reader wiki, wave reader is a reading assistant extension for web browsers like Chrome, and Firefox.
