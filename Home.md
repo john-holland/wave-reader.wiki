@@ -56,21 +56,29 @@ Welcome to the wave-reader wiki & specification!
 3.1 Functional Requirements
 
 3.1.1    Numbered and Described
+
 3.1.2    EARS format: "When [event], the system shall [response]")
+
 3.1.3    Include Specification by Example or BDD format (e.g., Gherkin)
 
 3.2 Non-Functional Requirements
 
 3.2.1    Performance (e.g., "95% of requests shall return in under 2 seconds")
+
 3.2.2    Security (e.g., "Only authenticated users can access admin API")
+
 3.2.3    Usability, Reliability, Compliance
 
 3.3 External Interface Requirements
 
 3.3.1    Performance Requirements
+
 3.3.2    Safety Requirements
+
 3.3.3    Security Requirements
+
 3.3.4    Software Quality Attributes
+
 3.3.5    Business Rules  
 
 3.4 System Features
