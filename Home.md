@@ -54,50 +54,50 @@ Eyes track semi automatically with the wave, like you're holding a book or phone
 
 ### 3.1 Functional Requirements
 
-3.1.1    Numbered and Described
+#### 3.1.1    Numbered and Described
 
-3.1.2    EARS format: "When [event], the system shall [response]")
+#### 3.1.2    EARS format: "When [event], the system shall [response]")
 
-3.1.3    Include Specification by Example or BDD format
+#### 3.1.3    Include Specification by Example or BDD format
 
 See https://github.com/john-holland/wave-reader/tree/main/test
 
 ### 3.2 Non-Functional Requirements
 
-3.2.1    Performance (e.g., "95% of requests shall return in under 2 seconds")
+#### 3.2.1    Performance (e.g., "95% of requests shall return in under 2 seconds")
 
 Popup opens immediately, and the keyboard shortcuts and wave activation happens within 20 milliseconds (preferably below 8ms). Animation is smooth and no more than 1 second added to loading time of any page (currently under 375kb cached).
 
-3.2.2    Security (e.g., "Only authenticated users can access admin API")
+#### 3.2.2    Security (e.g., "Only authenticated users can access admin API")
 
 EC2 or OpenShift security for services including SSH, Oauth2, and HTTPS.
 Google and Mozilla data syncing for user settings and history.
 Salted and hashed messages passed to front end for csrf.
 
-3.2.3    Usability, Reliability, Compliance
+#### 3.2.3    Usability, Reliability, Compliance
 
 
-3.3 External Interface Requirements
+### 3.3 External Interface Requirements
 
-### 3.3.1    Performance Requirements
+#### 3.3.1    Performance Requirements
 
-3.3.2    Safety Requirements
+#### 3.3.2    Safety Requirements
 
 CSS animations do not cause jittery effects or stuttering, but overloaded websites could slow the animation performance and induce this. Epilepsi warnings should be agreed to before use.
 
 Epilepsi warning checkbox and signoff.
 Epilepsi site reporting and safety features like an epilepsi safe or block list.
 
-3.3.3    Security Requirements
+#### 3.3.3    Security Requirements
 
 OAuth2 for user presence if available for premium features.
 HTTPS, SSH and no PII spread including user history, unless consented to for research.
 
-3.3.4    Software Quality Attributes
+#### 3.3.4    Software Quality Attributes
 
 Playwright and jest testing.
 
-3.3.5    Business Rules
+#### 3.3.5    Business Rules
 
 Free to use with donations. Premium features may require donation to use down the line and store user presence.
 
