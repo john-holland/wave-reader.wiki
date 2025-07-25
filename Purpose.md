@@ -1,1 +1,1 @@
-purpose
+Reading assistant extension for those with tracking issues, or suffering symptoms of dyslexia and ADD.
