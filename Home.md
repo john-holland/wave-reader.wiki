@@ -1,13 +1,11 @@
 
-Welcome to the wave-reader wiki!
+Welcome to the wave-reader wiki & specification!
 
-## Description
-
-A reading extension to help browser users conquer reading, attention, and tracking issues.
-
-1. Introduction
+## Introduction
 
            1.1 Purpose
+
+           - A reading extension to help browser users conquer reading, attention, and tracking issues.
 
            1.2 Intended Audience
 
@@ -17,13 +15,13 @@ A reading extension to help browser users conquer reading, attention, and tracki
 
            1.5 Definitions and Acronyms
 
-2. Overall Description
+## Overall Description
 
            2.1 User Needs
 
            2.2 Assumptions and Dependencies
 
-3. System Features and Requirements
+## System Features and Requirements
 
             3.1 Functional Requirements
 
@@ -47,7 +45,7 @@ A reading extension to help browser users conquer reading, attention, and tracki
 
           3.4 System Features
 
-4. Other Requirements
+## Other Requirements
 
          4.1 Database Requirements
 
@@ -57,7 +55,7 @@ A reading extension to help browser users conquer reading, attention, and tracki
 
          4.4 Risk Management (FMEA Matrix)
 
-5. Appendices
+## Appendices
 
          5.1 Glossary
 
