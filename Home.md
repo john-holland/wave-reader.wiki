@@ -58,6 +58,9 @@ Eyes track semi automatically with the wave, like you're holding a book or phone
 
 #### 3.1.2    EARS format: "When [event], the system shall [response]")
 
+When saving settings for path specific domain pages, like google.com/search, or forecast.io/search,
+the system shall associate these paths together weakly such that they may go where needed (given semantic shape).
+
 #### 3.1.3    Include Specification by Example or BDD format
 
 See https://github.com/john-holland/wave-reader/tree/main/test
